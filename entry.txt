@@ -1,0 +1,1 @@
+It works on my machine because I manually patched the libc binary at 3:14 AM while VP Miller stood over my desk breathing stale peppermint hot cocoa into my hair.
